@@ -13,7 +13,7 @@ A stylish and modern Weather Forecast application interface built with **Flutter
 
 ## Technologies Used
 - Flutter
-- Dart![Uploading DZ_Layout_UI.png…]()
+- Dart!
 
 
 ## How to Run
